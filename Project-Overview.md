@@ -8,14 +8,22 @@ Project will be completed using Buildroot release 2024.05.1
 The default raspberry pi 4 config will be used as a starting point
 
 # Hardware Platform
-TBD: Mention hardware platform you plan to use.  Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
 
 Project will be completed using a Raspberry Pi 4B which uses an ARM64 architecture (aarch64). It is a popular and well supported platform for linux projects. 
 
-AESD support page for Raspberry Pi here (https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Support)
+AESD support page for Raspberry Pi [here](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Support)
 
+Other devices include:
+* Logitech C270 webcam [Link](https://www.logitech.com/en-us/products/webcams/c270-hd-webcam.960-000694.html)
+* Small LCD screen [Link](https://www.digikey.com/en/products/detail/newhaven-display-intl/NHD-0216BZ-RN-YBW/1701194?s=N4IgTCBcDaIAQDkASARAtABjARgGwCEAtNAJQTQE18B1NBFEAXQF8g)
+* Various wires, LEDs, and breadboards for connecting devices
+* Door locking mechanism (Will likely use a placeholder since a device like this is not readily available, likely a servo motor)
+
+I already have access to all the above devices except a door locking mechanism which may be replaced by a servo motor. The C270 and Raspberry Pi were originally purchased for the Real-Time Embedded Systems course. 
 
 TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+
+
 
 # Open Source Projects Used
 TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
