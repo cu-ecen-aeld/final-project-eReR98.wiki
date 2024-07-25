@@ -1,6 +1,28 @@
-# Overview
+# Overview  (QR Code Security System)
 TBD: Add your project overview, including goals and motivation.
 Include at least one block diagram showing all hardware components and interactions.
+
+Are you tired of employees losing their badges? Do you long for a less secure system that makes it easy for employees to share their access codes with everyone and everything? Then I have just the thing for you. A QR Code security system!
+
+In case the above statement wasn't clear, a QR code based security system would neither be very secure nor practical, but I think it's a great learning opportunity for students like me. The goal of this project is to create a security system on a Raspberry Pi using Buildroot and a webcam. 
+
+![ProjectChart3](https://github.com/user-attachments/assets/97d33937-d2ca-438c-adc6-8f165ef4dd69)
+
+The functionality is simple. A company generates a QR code for each employee. The employee can display this QR code to a camera next to the door. If the QR code represents a valid ID/password, then the Pi opens the door for the employee. At a minimum, the project must be able to read the QR code and indicate that it is valid. Additional features will be added depending on the workload required to implement them. Since I am completing this project solo and am unsure of how much effort each task will require, I decided to split up the goals into minimum/target/stretch 
+
+## Minimum
+* Capture images using OpenCV
+* Read QR code and check for validity
+* Indicate to user that their code is valid/invalid
+## Target
+* Include LCD screen that displays employee name when QR code is read
+* Ability to add new authorized codes to system by scanning
+* Operate a locking mechanism or servo with the Pi
+* Store images when QR code is scanned + timestamp for logging purposes
+## Stretch
+* Store encrypted passwords or hashes of passwords to protect user data
+* Include support for various QR code types
+* Include support for live streaming video feed over network
 
 # Target Build System
 Project will be completed using Buildroot release 2024.05.1
