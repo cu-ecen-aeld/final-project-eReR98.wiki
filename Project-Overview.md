@@ -74,7 +74,7 @@ I am planning to leverage code used in my Real-Time Embedded Systems course for 
 # Source Code Organization
 TBD: Modify the content below:
 
-Buildroot or Yocto Repository will be hosted at [TBD]
+Buildroot or Yocto Repository will be hosted at https://github.com/cu-ecen-aeld/final-project-eReR98
 
 ApplicationX code will be hosted in in a repository at [TBD]
 
