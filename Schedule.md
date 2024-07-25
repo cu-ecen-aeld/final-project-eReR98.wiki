@@ -1,3 +1,5 @@
+# This page is currently a placeholder
+
 This page is a template for final project related scheduling tasks
 
 ## Helpful markdown links:
