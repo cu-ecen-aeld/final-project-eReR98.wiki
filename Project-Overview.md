@@ -49,8 +49,6 @@ I already have access to all the above devices except a door locking mechanism w
 
 [OpenCV](https://opencv.org/) used for interfacing with camera and image processing
 
-[buildroot-opencv](https://github.com/erstrom/buildroot-opencv). I found this project when researching OpenCV and Buildroot. It will likely be used as a reference for integrating OpenCV into Buildroot
-
 [Dropbear](https://matt.ucc.asn.au/dropbear/dropbear.html) for SSH communication (included with Buildroot).
 
 # Previously Discussed Content
@@ -72,13 +70,11 @@ My [assignment 9 code](https://github.com/cu-ecen-aeld/assignment-9-eReR98) will
 I am planning to leverage code used in my Real-Time Embedded Systems course for this project. I used V4L2 for my project, but will be using OpenCV for this one. I did not receive explicit permission to make that repository public so I won't post it here. 
 
 # Source Code Organization
-TBD: Modify the content below:
+Just two repositories will be used
 
-Buildroot or Yocto Repository will be hosted at https://github.com/cu-ecen-aeld/final-project-eReR98
+Buildroot Repository will be hosted at https://github.com/cu-ecen-aeld/final-project-eReR98
 
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
+QR Capture code will be hosted in in a repository at https://github.com/eReR98/QR-Capture-Code
 
 # Group Overview
 
