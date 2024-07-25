@@ -21,18 +21,26 @@ Other devices include:
 
 I already have access to all the above devices except a door locking mechanism which may be replaced by a servo motor. The C270 and Raspberry Pi were originally purchased for the Real-Time Embedded Systems course. 
 
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
-
-
-
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+
+[Buildroot](https://buildroot.org/)
+
+[OpenCV](https://opencv.org/) used for interfacing with camera and image processing
+
+[buildroot-opencv](https://github.com/erstrom/buildroot-opencv). I found this project when researching OpenCV and Buildroot. It will likely be used as a reference for integrating OpenCV into Buildroot
+
+[Dropbear](https://matt.ucc.asn.au/dropbear/dropbear.html) for SSH communication (included with Buildroot).
 
 # Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+
+My [assignment 9 code](https://github.com/cu-ecen-aeld/assignment-9-eReR98) will be referenced in configuring Buildroot. Other than that I do not plan on using previous assignments to complete this project.
 
 # New Content
 TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+
+From class, we discussed cryptography practices. These may be used in the stretch goals for this project in order to protect user information if the device is compromised. 
+
+This project also requires the use of a camera and image processing, which has not been discussed extensively in class. 
 
 # Shared Material
 TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
