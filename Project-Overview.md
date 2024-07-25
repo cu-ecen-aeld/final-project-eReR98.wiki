@@ -55,7 +55,9 @@ I already have access to all the above devices except a door locking mechanism w
 
 # Previously Discussed Content
 
-My [assignment 9 code](https://github.com/cu-ecen-aeld/assignment-9-eReR98) will be referenced in configuring Buildroot. Other than that I do not plan on using previous assignments to complete this project.
+This project will need to use concepts learned in this course such as Buildroot configuration, startup scripts, linking repositories, and cross-compilation. The system will also require drivers and additional dependencies to run the camera, which ties into the lectures on device drivers. 
+
+Stretch goals may require the use of multi-threading and timing code. 
 
 # New Content
 
@@ -64,6 +66,8 @@ From class, we discussed cryptography practices. These may be used in the stretc
 This project also requires the use of a camera and image processing, which has not been discussed extensively in class. 
 
 # Shared Material
+
+My [assignment 9 code](https://github.com/cu-ecen-aeld/assignment-9-eReR98) will be referenced in configuring Buildroot.
 
 I am planning to leverage code used in my Real-Time Embedded Systems course for this project. I used V4L2 for my project, but will be using OpenCV for this one. I did not receive explicit permission to make that repository public so I won't post it here. 
 
