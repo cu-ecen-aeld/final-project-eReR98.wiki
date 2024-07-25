@@ -10,7 +10,9 @@ The default raspberry pi 4 config will be used as a starting point
 # Hardware Platform
 TBD: Mention hardware platform you plan to use.  Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
 
-Project will be completed using a Raspberry Pi 4B which uses an ARM64 architecture (aarch64). It is a popular and well supported platform for linux projects. AESD support page here (https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Support)
+Project will be completed using a Raspberry Pi 4B which uses an ARM64 architecture (aarch64). It is a popular and well supported platform for linux projects. 
+
+AESD support page for Raspberry Pi here (https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Support)
 
 
 TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
