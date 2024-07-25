@@ -1,4 +1,4 @@
-# This is currently a placeholder
+# This page is currently a placeholder
 # Overview
 
 This page provide's an overview of <studentname's> contribution to the AESD Final Project <Projectname>
