@@ -1,6 +1,4 @@
 # Overview  (QR Code Security System)
-TBD: Add your project overview, including goals and motivation.
-Include at least one block diagram showing all hardware components and interactions.
 
 Are you tired of employees losing their badges? Do you long for a less secure system that makes it easy for employees to share their access codes with everyone and everything? Then I have just the thing for you. A QR Code security system!
 
