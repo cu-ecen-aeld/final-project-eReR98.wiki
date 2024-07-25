@@ -36,14 +36,14 @@ I already have access to all the above devices except a door locking mechanism w
 My [assignment 9 code](https://github.com/cu-ecen-aeld/assignment-9-eReR98) will be referenced in configuring Buildroot. Other than that I do not plan on using previous assignments to complete this project.
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
 
 From class, we discussed cryptography practices. These may be used in the stretch goals for this project in order to protect user information if the device is compromised. 
 
 This project also requires the use of a camera and image processing, which has not been discussed extensively in class. 
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+
+I am planning to leverage code used in my Real-Time Embedded Systems course for this project. I used V4L2 for my project, but will be using OpenCV for this one. I did not receive explicit permission to make that repository public so I won't post it here. 
 
 # Source Code Organization
 TBD: Modify the content below:
