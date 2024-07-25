@@ -22,6 +22,8 @@ The functionality is simple. A company generates a QR code for each employee. Th
 * Include support for various QR code types
 * Include support for live streaming video feed over network
 
+I will complete as many of these as possible within 30-45 hours of work.
+
 # Target Build System
 Project will be completed using Buildroot release 2024.05.1
 
