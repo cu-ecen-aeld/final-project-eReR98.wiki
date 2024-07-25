@@ -81,4 +81,4 @@ QR Capture code will be hosted in in a repository at https://github.com/eReR98/Q
 N/A. This project will be completed solo
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+[Click here to see the schedule page](https://github.com/cu-ecen-aeld/final-project-eReR98/wiki/Schedule)
