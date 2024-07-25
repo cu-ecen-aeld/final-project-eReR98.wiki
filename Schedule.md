@@ -13,7 +13,7 @@ Please use these status icons for the status column:
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     | ✔️ :  | Aaron              | [Buildroot Setup](https://github.com/eReR98/QR-Capture-Code/issues/1) |
+| Sprint 1     | ✔️   | Aaron              | [Buildroot Setup](https://github.com/eReR98/QR-Capture-Code/issues/1) |
 | Sprint 1     | ➕        | Aaron              | [OpenCV Integration](https://github.com/eReR98/QR-Capture-Code/issues/2) |
 | Sprint 2     | 🔴                  | Aaron              | [Create QR Code Reading Service](https://github.com/eReR98/QR-Capture-Code/issues/3) |
 | Sprint 2     | :red_circle:       | Aaron              | [Output pass/fail to LCD](https://github.com/eReR98/QR-Capture-Code/issues/4) |
