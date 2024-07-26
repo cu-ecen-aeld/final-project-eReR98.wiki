@@ -1,3 +1,4 @@
+[Link to project page here](https://github.com/users/eReR98/projects/2). It may be more up-to-date than this page
 
 ## Status Icons
 Please use these status icons for the status column:
