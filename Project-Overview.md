@@ -49,6 +49,10 @@ I already have access to all the above devices except a door locking mechanism w
 
 [OpenCV](https://opencv.org/) used for interfacing with camera and image processing
 
+[Buildroot-OpenCV](https://github.com/erstrom/buildroot-opencv) A project containing example code for OpenCV/Buildroot. Will likely be used as a reference
+
+[Python3](https://www.python.org/). Python is commonly used on the raspberry pi for interfacing with drivers (such as OpenCV and servo controls). 
+
 [Dropbear](https://matt.ucc.asn.au/dropbear/dropbear.html) for SSH communication (included with Buildroot).
 
 # Previously Discussed Content
