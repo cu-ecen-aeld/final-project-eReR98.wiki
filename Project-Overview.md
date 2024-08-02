@@ -55,6 +55,8 @@ I already have access to all the above devices except a door locking mechanism w
 
 [Dropbear](https://matt.ucc.asn.au/dropbear/dropbear.html) for SSH communication (included with Buildroot).
 
+[Raspberrypi-lcd](https://github.com/leon-anavi/raspberrypi-lcd/blob/master/raspberrypi-lcd.py). Example scripts for controlling LCD display on the pi. Was the only code the lined up with the project hardware
+
 # Previously Discussed Content
 
 This project will need to use concepts learned in this course such as Buildroot configuration, startup scripts, linking repositories, and cross-compilation. The system will also require drivers and additional dependencies to run the camera, which ties into the lectures on device drivers. 
