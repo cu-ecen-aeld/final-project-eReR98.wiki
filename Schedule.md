@@ -20,5 +20,5 @@ Please use these status icons for the status column:
 | Sprint 2     | ✔️        | Aaron              | [Output pass/fail to LCD](https://github.com/eReR98/QR-Capture-Code/issues/4) |
 | Sprint 2     | ✔️        | Aaron              | [Implement door control via servo](https://github.com/eReR98/QR-Capture-Code/issues/5) |
 | Sprint 3     | ✔️     | Aaron              | [Include ability to add trusted QR Codes during runtime](https://github.com/eReR98/QR-Capture-Code/issues/6) |
-| Sprint 3     | ❌     | Aaron              | [Add hashing code for data protection](https://github.com/eReR98/QR-Capture-Code/issues/7) |
-| Sprint 3     | ➕       | Aaron              | [Add logging data](https://github.com/eReR98/QR-Capture-Code/issues/8) |
+| Sprint 3     | ➕      | Aaron              | [Add hashing code for data protection](https://github.com/eReR98/QR-Capture-Code/issues/7) |
+| Sprint 3     | ✔️        | Aaron              | [Add logging data](https://github.com/eReR98/QR-Capture-Code/issues/8) |
