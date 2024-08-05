@@ -1,5 +1,17 @@
 # Overview
-This page provides an overview of my QR security system project. I Completed this project solo. 
+This page provides an overview of my QR security system project. I Completed this project solo, so all the work was completed by me.
+
+As a reminder, the goals were:
+
+* Capture images using OpenCV
+* Read QR code and check for validity
+* Indicate to user that their code is valid/invalid
+* Include LCD screen that displays employee name when QR code is read
+* Ability to add new authorized codes to system by scanning
+* Operate a locking mechanism or servo with the Pi
+* Store encrypted passwords or hashes of passwords to protect user data
+* Log system actions and user access history
+
 
 I am splitting this into two videos, one that shows a hardware demo, and one that shows how it runs on the pi through an ssh connection. I'll try to keep them under 5 minutes total.
 
