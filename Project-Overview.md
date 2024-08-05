@@ -90,3 +90,6 @@ N/A. This project will be completed solo
 
 # Schedule Page
 [Click here to see the schedule page](https://github.com/cu-ecen-aeld/final-project-eReR98/wiki/Schedule)
+
+# Student Video Demo
+[Click here to see my video demo page](https://github.com/cu-ecen-aeld/final-project-eReR98/wiki/Final-Project-Video)
